@@ -1,0 +1,19 @@
+# Commands
+
+## Everyone
+1. Help Brings up the Help Menu
+
+## VIP
+1. Goodboi reponds with an emoji
+2. Inherits from Everyone
+
+## Mods/Admin
+1. Badboi Responds with a sad emoji
+2. Tempmute Temp mutes the user for the time specified
+3. Tempban Temp bans the user for the time specified
+4. Ban Bans the user
+5. Kick Kicks the user
+6. Inhertis from Everyone
+
+## Bot Admin
+1. Shutdown turns the bot off
