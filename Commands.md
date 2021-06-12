@@ -2,6 +2,7 @@
 
 ## Everyone
 1. Help Brings up the Help Menu
+2. Warns Displays the warnings for the user specified
 
 ## VIP
 1. Goodboi reponds with an emoji
@@ -14,6 +15,8 @@
 4. Ban Bans the user
 5. Kick Kicks the user
 6. Inhertis from Everyone
+7. Warn Warns the user specified can accept a reason
+
 
 ## Bot Admin
 1. Shutdown turns the bot off
