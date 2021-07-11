@@ -16,6 +16,7 @@
 5. Kick Kicks the user
 6. Inhertis from Everyone
 7. Warn Warns the user specified can accept a reason
+8. Vote Starts a vote that lasts for the time specified users can respond using the 2 reactions
 
 
 ## Bot Admin
